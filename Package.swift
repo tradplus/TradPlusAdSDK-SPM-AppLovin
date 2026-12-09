@@ -16,11 +16,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.18.0")
+            .exact("15.19.0")
         ),
         .package(
             url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git",
-            .exact("13.6.4")
+            .exact("13.7.0")
         ),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPAppLovinAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-AppLovin/releases/download/15.18.0/TPAppLovinAdapter-15.18.0.xcframework.zip",
-            checksum: "0da01c4ad7afa621716d1963a3730066c82738e0ad6ba261a500129ceab557a0"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-AppLovin/releases/download/15.19.0/TPAppLovinAdapter-15.19.0.xcframework.zip",
+            checksum: "6ce01ebe5c65134db8a7c8c3ce14a2156fe787acdf409c1e0730ac80a24f6c7a"
         ),
     ]
 )
